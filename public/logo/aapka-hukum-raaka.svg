@@ -1,0 +1,49 @@
+<svg width="320" height="96" viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="aapka-hukum-raaka - home services genie">
+  <title>aapka-hukum-raaka</title>
+  <defs>
+    <linearGradient id="ahr-genie" x1="8" y1="16" x2="72" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="ahr-smoke" x1="40" y1="6" x2="40" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DB2777" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon: magic lamp whose smoke curls up into a house/roof -->
+  <g>
+    <!-- Smoke trail curling from lamp spout up to the house -->
+    <path d="M46 58 C 40 50, 54 46, 48 38 C 42 30, 56 26, 50 18"
+          stroke="url(#ahr-smoke)" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+    <!-- House formed at top of the smoke (home-services cue) -->
+    <path d="M40 22 L58 10 L76 22 L76 24 L40 24 Z" fill="url(#ahr-genie)"/>
+    <rect x="45" y="24" width="26" height="16" rx="2" fill="url(#ahr-genie)" opacity="0.92"/>
+    <rect x="55" y="30" width="7" height="10" rx="1" fill="#F5B301"/>
+
+    <!-- Magic lamp body -->
+    <path d="M12 66 C 12 58, 22 54, 34 55 C 44 56, 52 58, 58 60 C 54 66, 44 70, 30 70 C 20 70, 14 69, 12 66 Z"
+          fill="url(#ahr-genie)"/>
+    <!-- Lamp spout -->
+    <path d="M56 59 C 62 57, 68 57, 72 59 C 68 61, 62 62, 57 62 Z" fill="url(#ahr-genie)"/>
+    <!-- Lamp lid + knob -->
+    <ellipse cx="30" cy="55" rx="12" ry="4" fill="url(#ahr-genie)"/>
+    <circle cx="30" cy="49" r="4" fill="#F5B301"/>
+    <!-- Lamp base -->
+    <rect x="18" y="70" width="26" height="5" rx="2.5" fill="url(#ahr-genie)"/>
+
+    <!-- Sparkles (genie magic) -->
+    <path d="M70 40 l1.6 3.4 3.4 1.6 -3.4 1.6 -1.6 3.4 -1.6 -3.4 -3.4 -1.6 3.4 -1.6 Z" fill="#F5B301"/>
+    <path d="M18 44 l1 2.2 2.2 1 -2.2 1 -1 2.2 -1 -2.2 -2.2 -1 2.2 -1 Z" fill="#F5B301"/>
+  </g>
+
+  <!-- Wordmark: uses currentColor so it adapts to dark/light theme -->
+  <g fill="currentColor">
+    <text x="92" y="44" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="24" font-weight="700" letter-spacing="0.5">aapka-hukum</text>
+    <text x="92" y="70" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="24" font-weight="700" letter-spacing="0.5" fill="#DB2777">raaka</text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="93" y="86" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="9" font-weight="500" letter-spacing="2.5" fill="currentColor" opacity="0.7">YOUR WISH, OUR COMMAND</text>
+</svg>

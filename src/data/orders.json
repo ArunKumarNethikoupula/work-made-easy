@@ -1,0 +1,36 @@
+[
+  {
+    "orderId": 5001,
+    "currency": "GBP",
+    "userId": 110,
+    "bookingId": 1005,
+    "hostId": 105,
+    "hostServiceId": 306,
+    "paymentMethod": "cod",
+    "totalAmount": 32,
+    "amountPaid": 5,
+    "balanceDue": 27,
+    "platformFee": 3.2,
+    "hostPayout": 28.8,
+    "paymentStatus": "partially_paid",
+    "cardLast4": "4242",
+    "createdAt": "2026-07-22T22:19:17.757Z"
+  },
+  {
+    "orderId": 5002,
+    "currency": "GBP",
+    "userId": 110,
+    "bookingId": 1006,
+    "hostId": 102,
+    "hostServiceId": 315,
+    "paymentMethod": "card",
+    "totalAmount": 76,
+    "amountPaid": 76,
+    "balanceDue": 0,
+    "platformFee": 7.6,
+    "hostPayout": 68.4,
+    "paymentStatus": "paid",
+    "cardLast4": "4242",
+    "createdAt": "2026-07-22T22:20:12.176Z"
+  }
+]

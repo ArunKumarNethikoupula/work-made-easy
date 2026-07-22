@@ -1,0 +1,482 @@
+[
+  {
+    "hostServiceId": 301,
+    "hostId": 101,
+    "serviceId": "full-home-deep-cleaning",
+    "price": 129,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.628Z"
+  },
+  {
+    "hostServiceId": 302,
+    "hostId": 103,
+    "serviceId": "full-home-deep-cleaning",
+    "price": 123,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.632Z"
+  },
+  {
+    "hostServiceId": 303,
+    "hostId": 102,
+    "serviceId": "bathroom-cleaning",
+    "price": 43,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.635Z"
+  },
+  {
+    "hostServiceId": 304,
+    "hostId": 103,
+    "serviceId": "kitchen-cleaning",
+    "price": 47,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.639Z"
+  },
+  {
+    "hostServiceId": 305,
+    "hostId": 104,
+    "serviceId": "sofa-upholstery-cleaning",
+    "price": 47,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.642Z"
+  },
+  {
+    "hostServiceId": 306,
+    "hostId": 105,
+    "serviceId": "carpet-cleaning",
+    "price": 32,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.644Z"
+  },
+  {
+    "hostServiceId": 307,
+    "hostId": 101,
+    "serviceId": "mattress-cleaning",
+    "price": 30,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.648Z"
+  },
+  {
+    "hostServiceId": 308,
+    "hostId": 103,
+    "serviceId": "mattress-cleaning",
+    "price": 29,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.653Z"
+  },
+  {
+    "hostServiceId": 309,
+    "hostId": 102,
+    "serviceId": "water-tank-cleaning",
+    "price": 65,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.656Z"
+  },
+  {
+    "hostServiceId": 310,
+    "hostId": 103,
+    "serviceId": "general-pest-control",
+    "price": 52,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.658Z"
+  },
+  {
+    "hostServiceId": 311,
+    "hostId": 104,
+    "serviceId": "cockroach-ant-control",
+    "price": 44,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.662Z"
+  },
+  {
+    "hostServiceId": 312,
+    "hostId": 105,
+    "serviceId": "termite-control",
+    "price": 134,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.665Z"
+  },
+  {
+    "hostServiceId": 313,
+    "hostId": 101,
+    "serviceId": "ac-service-repair",
+    "price": 49,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.669Z"
+  },
+  {
+    "hostServiceId": 314,
+    "hostId": 103,
+    "serviceId": "ac-service-repair",
+    "price": 47,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.672Z"
+  },
+  {
+    "hostServiceId": 315,
+    "hostId": 102,
+    "serviceId": "ac-installation",
+    "price": 76,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.689Z"
+  },
+  {
+    "hostServiceId": 316,
+    "hostId": 103,
+    "serviceId": "refrigerator-repair",
+    "price": 43,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.698Z"
+  },
+  {
+    "hostServiceId": 317,
+    "hostId": 104,
+    "serviceId": "washing-machine-repair",
+    "price": 44,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.702Z"
+  },
+  {
+    "hostServiceId": 318,
+    "hostId": 105,
+    "serviceId": "microwave-repair",
+    "price": 32,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.705Z"
+  },
+  {
+    "hostServiceId": 319,
+    "hostId": 101,
+    "serviceId": "water-purifier-service",
+    "price": 39,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.709Z"
+  },
+  {
+    "hostServiceId": 320,
+    "hostId": 103,
+    "serviceId": "water-purifier-service",
+    "price": 37,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.714Z"
+  },
+  {
+    "hostServiceId": 321,
+    "hostId": 102,
+    "serviceId": "geyser-water-heater-repair",
+    "price": 44,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.718Z"
+  },
+  {
+    "hostServiceId": 322,
+    "hostId": 103,
+    "serviceId": "chimney-repair",
+    "price": 42,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.722Z"
+  },
+  {
+    "hostServiceId": 323,
+    "hostId": 104,
+    "serviceId": "television-repair",
+    "price": 47,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.726Z"
+  },
+  {
+    "hostServiceId": 324,
+    "hostId": 105,
+    "serviceId": "gas-stove-repair",
+    "price": 27,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.730Z"
+  },
+  {
+    "hostServiceId": 325,
+    "hostId": 101,
+    "serviceId": "switch-socket-repair",
+    "price": 25,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.733Z"
+  },
+  {
+    "hostServiceId": 326,
+    "hostId": 103,
+    "serviceId": "switch-socket-repair",
+    "price": 24,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.736Z"
+  },
+  {
+    "hostServiceId": 327,
+    "hostId": 102,
+    "serviceId": "ceiling-fan-installation",
+    "price": 31,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.739Z"
+  },
+  {
+    "hostServiceId": 328,
+    "hostId": 103,
+    "serviceId": "home-wiring",
+    "price": 85,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.744Z"
+  },
+  {
+    "hostServiceId": 329,
+    "hostId": 104,
+    "serviceId": "tap-mixer-repair",
+    "price": 25,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.748Z"
+  },
+  {
+    "hostServiceId": 330,
+    "hostId": 105,
+    "serviceId": "drainage-blockage-clearing",
+    "price": 32,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.752Z"
+  },
+  {
+    "hostServiceId": 331,
+    "hostId": 101,
+    "serviceId": "toilet-repair",
+    "price": 30,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.756Z"
+  },
+  {
+    "hostServiceId": 332,
+    "hostId": 103,
+    "serviceId": "toilet-repair",
+    "price": 29,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.760Z"
+  },
+  {
+    "hostServiceId": 333,
+    "hostId": 102,
+    "serviceId": "furniture-repair",
+    "price": 35,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.763Z"
+  },
+  {
+    "hostServiceId": 334,
+    "hostId": 103,
+    "serviceId": "door-repair",
+    "price": 28,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.766Z"
+  },
+  {
+    "hostServiceId": 335,
+    "hostId": 104,
+    "serviceId": "furniture-assembly",
+    "price": 36,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.770Z"
+  },
+  {
+    "hostServiceId": 336,
+    "hostId": 105,
+    "serviceId": "wall-mounting",
+    "price": 24,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.775Z"
+  },
+  {
+    "hostServiceId": 337,
+    "hostId": 101,
+    "serviceId": "interior-wall-painting",
+    "price": 199,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.779Z"
+  },
+  {
+    "hostServiceId": 338,
+    "hostId": 103,
+    "serviceId": "interior-wall-painting",
+    "price": 189,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.782Z"
+  },
+  {
+    "hostServiceId": 339,
+    "hostId": 102,
+    "serviceId": "exterior-wall-painting",
+    "price": 329,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.796Z"
+  },
+  {
+    "hostServiceId": 340,
+    "hostId": 103,
+    "serviceId": "waterproofing",
+    "price": 151,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.800Z"
+  },
+  {
+    "hostServiceId": 341,
+    "hostId": 104,
+    "serviceId": "wood-polishing",
+    "price": 93,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.804Z"
+  },
+  {
+    "hostServiceId": 342,
+    "hostId": 105,
+    "serviceId": "false-ceiling-installation",
+    "price": 224,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.808Z"
+  },
+  {
+    "hostServiceId": 343,
+    "hostId": 101,
+    "serviceId": "curtain-blind-installation",
+    "price": 26,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.811Z"
+  },
+  {
+    "hostServiceId": 344,
+    "hostId": 103,
+    "serviceId": "curtain-blind-installation",
+    "price": 25,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.814Z"
+  },
+  {
+    "hostServiceId": 345,
+    "hostId": 102,
+    "serviceId": "cctv-installation",
+    "price": 109,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.818Z"
+  },
+  {
+    "hostServiceId": 346,
+    "hostId": 103,
+    "serviceId": "smart-home-device-setup",
+    "price": 29,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.822Z"
+  },
+  {
+    "hostServiceId": 347,
+    "hostId": 104,
+    "serviceId": "sofa-repair-reupholstery",
+    "price": 188,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.826Z"
+  },
+  {
+    "hostServiceId": 348,
+    "hostId": 105,
+    "serviceId": "home-painting-consultation",
+    "price": 17,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.829Z"
+  },
+  {
+    "hostServiceId": 349,
+    "hostId": 101,
+    "serviceId": "womens-salon-haircut",
+    "price": 35,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.833Z"
+  },
+  {
+    "hostServiceId": 350,
+    "hostId": 103,
+    "serviceId": "womens-salon-haircut",
+    "price": 33,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.837Z"
+  },
+  {
+    "hostServiceId": 351,
+    "hostId": 102,
+    "serviceId": "womens-salon-facial",
+    "price": 50,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.841Z"
+  },
+  {
+    "hostServiceId": 352,
+    "hostId": 103,
+    "serviceId": "waxing-threading",
+    "price": 24,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.846Z"
+  },
+  {
+    "hostServiceId": 353,
+    "hostId": 104,
+    "serviceId": "manicure-pedicure",
+    "price": 41,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.850Z"
+  },
+  {
+    "hostServiceId": 354,
+    "hostId": 105,
+    "serviceId": "mens-salon-grooming",
+    "price": 26,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.854Z"
+  },
+  {
+    "hostServiceId": 355,
+    "hostId": 101,
+    "serviceId": "massage-therapy-men",
+    "price": 55,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.858Z"
+  },
+  {
+    "hostServiceId": 356,
+    "hostId": 103,
+    "serviceId": "massage-therapy-men",
+    "price": 52,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.861Z"
+  },
+  {
+    "hostServiceId": 357,
+    "hostId": 102,
+    "serviceId": "massage-therapy-women",
+    "price": 61,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.864Z"
+  },
+  {
+    "hostServiceId": 358,
+    "hostId": 103,
+    "serviceId": "bridal-makeup",
+    "price": 237,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.869Z"
+  },
+  {
+    "hostServiceId": 359,
+    "hostId": 104,
+    "serviceId": "gardening-lawn-care",
+    "price": 42,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.873Z"
+  },
+  {
+    "hostServiceId": 360,
+    "hostId": 105,
+    "serviceId": "home-shifting-movers",
+    "price": 179,
+    "active": true,
+    "createdAt": "2026-07-22T21:46:59.876Z"
+  }
+]

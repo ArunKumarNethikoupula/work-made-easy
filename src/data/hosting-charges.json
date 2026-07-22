@@ -1,0 +1,52 @@
+[
+  {
+    "chargeId": 9001,
+    "hostId": 101,
+    "amount": 12,
+    "currency": "GBP",
+    "periodStart": "2026-01-01",
+    "periodEnd": "2027-01-01",
+    "status": "charged",
+    "createdAt": "2026-07-22T21:46:59.599Z"
+  },
+  {
+    "chargeId": 9002,
+    "hostId": 102,
+    "amount": 12,
+    "currency": "GBP",
+    "periodStart": "2026-01-01",
+    "periodEnd": "2027-01-01",
+    "status": "charged",
+    "createdAt": "2026-07-22T21:46:59.606Z"
+  },
+  {
+    "chargeId": 9003,
+    "hostId": 103,
+    "amount": 12,
+    "currency": "GBP",
+    "periodStart": "2026-01-01",
+    "periodEnd": "2027-01-01",
+    "status": "charged",
+    "createdAt": "2026-07-22T21:46:59.612Z"
+  },
+  {
+    "chargeId": 9004,
+    "hostId": 104,
+    "amount": 12,
+    "currency": "GBP",
+    "periodStart": "2026-01-01",
+    "periodEnd": "2027-01-01",
+    "status": "charged",
+    "createdAt": "2026-07-22T21:46:59.619Z"
+  },
+  {
+    "chargeId": 9005,
+    "hostId": 105,
+    "amount": 12,
+    "currency": "GBP",
+    "periodStart": "2026-01-01",
+    "periodEnd": "2027-01-01",
+    "status": "charged",
+    "createdAt": "2026-07-22T21:46:59.625Z"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "userId": 101,
+    "role": "host",
+    "name": "SparkleClean Co.",
+    "email": "ops@sparkleclean.demo",
+    "passwordHash": "$2b$10$TDLyIF44KQcn.bdTZiAip.JXv4ioXbGP0pWSSXvoIKSu1.OYuc55i",
+    "createdAt": "2026-07-22T21:46:59.595Z"
+  },
+  {
+    "userId": 102,
+    "role": "host",
+    "name": "FixIt Pros",
+    "email": "team@fixitpros.demo",
+    "passwordHash": "$2b$10$TDLyIF44KQcn.bdTZiAip.JXv4ioXbGP0pWSSXvoIKSu1.OYuc55i",
+    "createdAt": "2026-07-22T21:46:59.603Z"
+  },
+  {
+    "userId": 103,
+    "role": "host",
+    "name": "HomeGlow Services",
+    "email": "hello@homeglow.demo",
+    "passwordHash": "$2b$10$TDLyIF44KQcn.bdTZiAip.JXv4ioXbGP0pWSSXvoIKSu1.OYuc55i",
+    "createdAt": "2026-07-22T21:46:59.609Z"
+  },
+  {
+    "userId": 104,
+    "role": "host",
+    "name": "BrightNest",
+    "email": "care@brightnest.demo",
+    "passwordHash": "$2b$10$TDLyIF44KQcn.bdTZiAip.JXv4ioXbGP0pWSSXvoIKSu1.OYuc55i",
+    "createdAt": "2026-07-22T21:46:59.616Z"
+  },
+  {
+    "userId": 105,
+    "role": "host",
+    "name": "TrustyHands",
+    "email": "support@trustyhands.demo",
+    "passwordHash": "$2b$10$TDLyIF44KQcn.bdTZiAip.JXv4ioXbGP0pWSSXvoIKSu1.OYuc55i",
+    "createdAt": "2026-07-22T21:46:59.623Z"
+  },
+  {
+    "userId": 106,
+    "role": "customer",
+    "name": "Rajesh",
+    "email": "Testmail123@gmail.com",
+    "passwordHash": "$2b$10$1l5htFpkXK6THJk/uKPdWOgfgX6grcb5RLk3FF4LmgOLbcrNm0TSq",
+    "createdAt": "2026-07-22T22:14:45.540Z"
+  },
+  {
+    "userId": 107,
+    "role": "customer",
+    "name": "Rajesh",
+    "email": "testmail@gmail.com",
+    "passwordHash": "$2b$10$7BDaB4bTIh.jHXrD/YBLjuC/OCu/X3qs5AemyUITTuMDMe8byMGpq",
+    "createdAt": "2026-07-22T22:15:23.307Z"
+  },
+  {
+    "userId": 108,
+    "role": "customer",
+    "name": "Test User",
+    "email": "testuser1301019599@example.com",
+    "passwordHash": "$2b$10$MxIdBZZEXVn25/GXDqSFt.M8IVwdxeLmWhdGjIYsIDgsPmrmp0MTu",
+    "createdAt": "2026-07-22T22:16:53.391Z"
+  },
+  {
+    "userId": 109,
+    "role": "customer",
+    "name": "Test User",
+    "email": "t748765713@example.com",
+    "passwordHash": "$2b$10$7OyncqA8de70ZlfUqSqLJe1ACgaeNuPt7LXGS9a1ayzIKvOjH1v.i",
+    "createdAt": "2026-07-22T22:17:02.497Z"
+  },
+  {
+    "userId": 110,
+    "role": "customer",
+    "name": "Rajesh",
+    "email": "testmail@example.com",
+    "passwordHash": "$2b$10$uuJRDZFxx9HeIAUQsK0/feJqbASO6.iOcjJhBKQ4gNNAfQNT2LVS.",
+    "createdAt": "2026-07-22T22:17:44.347Z"
+  }
+]
